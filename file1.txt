@@ -3,3 +3,5 @@ New line
 added another line
 feature branch updated
 Change from branch1
+Change from branch2
+
